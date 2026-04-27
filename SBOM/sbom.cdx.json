@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-CallChecker"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-CallChecker",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-CallChecker"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.009-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "492c1334920ee406ea64eeae03f9a4cce23204d9022d51fe484c85ff32ec3458"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "09ba9f898d3ba9d00ac6356973b848353e586d7379be07704fa5ebc1caf5ebca"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-CallChecker@0.009-1",
+      "type": "library",
+      "version": "0.009-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7a46caef9c48908f00fe8985dcecc4ec55f42e6c4efaafce9dbdaf9d45a37bc4"
+        }
+      ],
+      "name": "Devel-CallChecker-0.009.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CallChecker-0.009.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-CallChecker-0.009.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-CallChecker"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-CallChecker",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-CallChecker"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.009-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "492c1334920ee406ea64eeae03f9a4cce23204d9022d51fe484c85ff32ec3458"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "09ba9f898d3ba9d00ac6356973b848353e586d7379be07704fa5ebc1caf5ebca"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-CallChecker@0.009-1",
+      "type": "library",
+      "version": "0.009-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

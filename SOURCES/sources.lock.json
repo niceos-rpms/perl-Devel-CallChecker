@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Devel-CallChecker-0.009.tar.gz",
+      "gost12": "dfcd538615748a87bc092d53f734abc78c69091849ac9cefbd9b014e96684f8f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Devel-CallChecker-0.009.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CallChecker-0.009.tar.gz",
+      "sha256": "7a46caef9c48908f00fe8985dcecc4ec55f42e6c4efaafce9dbdaf9d45a37bc4",
+      "size": 20981,
+      "token": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-CallChecker-0.009.tar.gz",
+      "wanted": "Devel-CallChecker-0.009.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Devel-CallChecker",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.009-1",
+    "name": "perl-Devel-CallChecker",
+    "release": "1",
+    "version": "0.009"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Devel-CallChecker.spec",
+    "gost12": "cd835b7d8db4a50fcf7ab3471a7c7a13a8e25f5ad832922597c8551ac8e5a0a2",
+    "preprocessed_sha256": "96514166b372facbb889fe436bc9bb60d33285aff6521a0eb6a1444018e84004",
+    "sha256": "492c1334920ee406ea64eeae03f9a4cce23204d9022d51fe484c85ff32ec3458"
+  }
+}
